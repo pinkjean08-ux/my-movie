@@ -15,4 +15,4 @@ url = "http://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDaily
 response = requests.get(url, params={"key": KOBIS_KEY, "targetDt": yesterday})
 
 st.write("상태코드:", response.status_code)
-st.json(response.json())                 # 응답 JSON을 접었다 펼 수 있게 표시
+st.json(response.json())                 # 응답 JSON을 접었다 펼 수 있게 표시하기
